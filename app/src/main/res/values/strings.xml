@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Screen Time Widget</string>
+    <string name="screen_time">Screen time</string>
+    <string name="today">Today</string>
+    <string name="unlocked_screen_time">Unlocked screen time</string>
+    <string name="unlocked_today">Unlocked screen time today</string>
+    <string name="widget_tap_setup">Tap to set up</string>
+    <string name="back_to_screen_time">Back to screen time</string>
+    <string name="widget_setup">Set up</string>
+    <string name="widget_allow_usage">Allow usage access to see your time.</string>
+    <string name="lock_screen_app_names">Show app names on lock screen</string>
+    <string name="widget_description">Today’s screen time and your three most-used apps. Tap to view all apps.</string>
+</resources>

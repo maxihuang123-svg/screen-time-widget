@@ -1,0 +1,45 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="@dimen/widget_padding" android:background="@drawable/widget_background">
+    <LinearLayout android:id="@+id/widget_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="2dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/screen_time" android:includeFontPadding="false" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="@color/secondary_text" android:singleLine="true" />
+        <TextView android:id="@+id/widget_today" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/today" android:textSize="12sp" android:textColor="@color/secondary_text" />
+    </LinearLayout>
+    <TextView android:id="@+id/widget_total" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/widget_setup" android:textSize="@dimen/widget_total_size" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" android:letterSpacing="-0.03" android:includeFontPadding="false" android:textColor="@color/primary" android:maxLines="1" android:ellipsize="end" />
+    <LinearLayout android:id="@+id/widget_apps" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp">
+    <LinearLayout android:id="@+id/widget_row_1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+        <ImageView android:id="@+id/widget_icon_1" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="10dp" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/widget_name_1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:includeFontPadding="false" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="@color/on_surface" android:singleLine="true" android:ellipsize="end" />
+                <TextView android:id="@+id/widget_time_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:includeFontPadding="false" android:textSize="12sp" android:fontFeatureSettings="tnum" android:textColor="@color/secondary_text" android:singleLine="true" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/widget_bar_1" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="3dp" android:layout_marginTop="3dp" android:max="1000" android:progressDrawable="@drawable/usage_bar" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_row_2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+        <ImageView android:id="@+id/widget_icon_2" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="10dp" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/widget_name_2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:includeFontPadding="false" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="@color/on_surface" android:singleLine="true" android:ellipsize="end" />
+                <TextView android:id="@+id/widget_time_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:includeFontPadding="false" android:textSize="12sp" android:fontFeatureSettings="tnum" android:textColor="@color/secondary_text" android:singleLine="true" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/widget_bar_2" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="3dp" android:layout_marginTop="3dp" android:max="1000" android:progressDrawable="@drawable/usage_bar" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_row_3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+        <ImageView android:id="@+id/widget_icon_3" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="10dp" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/widget_name_3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:includeFontPadding="false" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="@color/on_surface" android:singleLine="true" android:ellipsize="end" />
+                <TextView android:id="@+id/widget_time_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:includeFontPadding="false" android:textSize="12sp" android:fontFeatureSettings="tnum" android:textColor="@color/secondary_text" android:singleLine="true" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/widget_bar_3" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="3dp" android:layout_marginTop="3dp" android:max="1000" android:progressDrawable="@drawable/usage_bar" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+        <TextView android:id="@+id/widget_empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/widget_allow_usage" android:textSize="13sp" android:textColor="@color/secondary_text" android:maxLines="2" android:ellipsize="end" />
+    </LinearLayout>
+    <TextView android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/widget_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginTop="6dp">
+        <TextView android:id="@+id/widget_status" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/widget_tap_setup" android:textSize="11sp" android:textColor="@color/secondary_text" android:maxLines="1" android:ellipsize="end" />
+        <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_open" android:layout_marginStart="8dp" android:importantForAccessibility="no" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="primary">#A1D3B5</color><color name="on_primary">#133C2D</color>
+    <color name="surface">#121A16</color><color name="on_surface">#E1EBE4</color>
+    <color name="secondary_text">#B9CBBF</color><color name="outline">#42594B</color>
+    <color name="container">#253E30</color>
+    <color name="widget_surface">#1E3026</color>
+    <color name="widget_track">#3C5545</color>
+</resources>
