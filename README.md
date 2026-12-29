@@ -4,13 +4,19 @@ See how long your phone has been unlocked today. A resizable Android home-screen
 
 **[Download the signed APK](https://github.com/maxihuang123-svg/screen-time-widget/releases/latest/download/screen-time-widget-1.0.0.apk)** · [Release notes and checksum](https://github.com/maxihuang123-svg/screen-time-widget/releases/tag/v1.0.0) · Android 10 or later
 
-![Illustration with fictional usage. The expanded and compact widgets show 2 hours and 42 minutes. The lock-screen notification hides application names.](docs/sample.svg)
+## Demo
 
-*Illustration with fictional data. Widget size and notification placement depend on your phone and launcher.*
+Resize the widget, switch to dark mode and check the optional lock-screen notification. This animated preview uses the app’s layouts and fictional sample data.
+
+https://github.com/user-attachments/assets/deb9cba9-6a09-4d24-88d9-04d2f4ffbbc8
 
 ## Try it without granting access
 
 Open the app and tap **Preview with sample data**. This mode fills the actual Android widget and notification layouts with a fictional day. You can compare the regular and compact versions before deciding whether to turn on usage access.
+
+![Illustration with fictional usage. The expanded and compact widgets show 2 hours and 42 minutes. The lock-screen notification hides application names.](docs/sample.svg)
+
+*Illustration with fictional data. Widget size and notification placement depend on your phone and launcher.*
 
 ## Use your own data
 
